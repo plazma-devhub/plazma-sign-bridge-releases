@@ -95,13 +95,13 @@ Pay, который уже подтвердил оплату, и зачисле�
 
 ## Установка с нуля
 
-1. Скачайте [полный комплект Windows 0.2.15](https://github.com/plazma-devhub/plazma-sign-bridge-releases/releases/download/extension-v0.2.15/plazma-sign-bridge-windows.zip) и полностью распакуйте в постоянную папку.
+1. Скачайте [полный комплект Windows 0.2.17](https://github.com/plazma-devhub/plazma-sign-bridge-releases/releases/download/extension-v0.2.17/plazma-sign-bridge-windows.zip) и полностью распакуйте в постоянную папку.
 2. Откройте `chrome://extensions` (Edge: `edge://extensions`), включите режим разработчика.
 3. Нажмите «Загрузить распакованное расширение» и выберите подпапку `bnovo-sign-bridge`.
 4. Откройте расширение и скопируйте его ID. Запустите `Install-Updater.cmd`, выберите установленную папку расширения и вставьте ID. Запрос предыдущего ID пропустите клавишей Enter.
 5. Перезагрузите расширение, проверьте сообщение «Помощник подключён», заполните настройки подключения и сохраните их.
 
-Если нужно обновить только первоначального помощника версии 1, скачайте [отдельный ZIP помощника версии 2](https://github.com/plazma-devhub/plazma-sign-bridge-releases/releases/download/extension-v0.2.15/plazma-sign-bridge-updater-windows.zip) и запустите установщик с прежней папкой и ID. Само расширение затем обновляется по кнопке.
+Если нужно обновить только первоначального помощника версии 1, скачайте [отдельный ZIP помощника версии 2](https://github.com/plazma-devhub/plazma-sign-bridge-releases/releases/download/extension-v0.2.17/plazma-sign-bridge-updater-windows.zip) и запустите установщик с прежней папкой и ID. Само расширение затем обновляется по кнопке.
 
 ## Настройки
 
